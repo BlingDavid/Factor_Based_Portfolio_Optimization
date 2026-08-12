@@ -1,12 +1,16 @@
-node_modules/
-.expo/
-dist/
-web-build/
-npm-debug.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets — never commit
 .env*
+*.key
+*.pem
+
+# OS
+.DS_Store
